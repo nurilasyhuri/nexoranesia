@@ -18,6 +18,21 @@ const nextConfig: NextConfig = {
       },
     ];
   },
+  async rewrites() {
+    const lpOrigin = (
+      process.env.NEXORA_LP_ORIGIN || 'https://nexora-lp-tau.vercel.app'
+    ).replace(/\/+$/, '');
+    return [
+      {
+        source: '/lp',
+        destination: `${lpOrigin}/`,
+      },
+      {
+        source: '/lp/:path*',
+        destination: `${lpOrigin}/:path*`,
+      },
+    ];
+  },
   turbopack: {
     rules: {
       "*.css": {
