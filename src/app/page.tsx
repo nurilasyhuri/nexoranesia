@@ -146,6 +146,12 @@ export default function HomePage() {
       />
 
       <main className="flex-1">
+        {/* QS. Sad: 54 */}
+        <p className="text-center text-xs sm:text-sm text-neutral-700 bg-white border-b border-neutral-200/70 py-2 px-4">
+          <span dir="rtl" lang="ar" className="font-serif text-sm sm:text-base text-neutral-900">إِنَّ هَٰذَا لَرِزْقُنَا مَا لَهُۥ مِن نَّفَادٍ</span>
+          <span className="mx-1.5 text-neutral-400">·</span>
+          <span>Sesungguhnya ini adalah benar-benar rezeki dari Kami yang tiada habis-habisnya. (QS. Sad: 54)</span>
+        </p>
         {/* ======================================================== */}
         {/* 1. HERO SLIDESHOW (HOME) - FULLY MOBILE FRIENDLY         */}
         {/* ======================================================== */}
@@ -671,6 +677,7 @@ export default function HomePage() {
             </div>
           </div>
         </section>
+
       </main>
 
       <Footer />
