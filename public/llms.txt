@@ -1,0 +1,35 @@
+# NEXORANESIA
+
+> NEXORANESIA (PT Nexoranesia Teknologi Nusantara) is an integrated robotics, coding, AI, and STEAM education and engineering ecosystem based in Malang, Indonesia.
+
+## Overview
+
+NEXORANESIA serves students, makers, schools, institutions, and enterprises across six core units:
+
+- **NEXORANESIA Academy**: Coding, robotics, AI, game development, web development, and IoT courses for kids, teens, and adults.
+- **NEXORANESIA Robotics**: Educational robotics, competition robots (such as soccer robots and line followers), robotic arms, and custom robotics R&D/prototyping.
+- **NEXORANESIA Store**: Robotics kits, microcontrollers (Arduino, ESP32), sensors, motors, robot parts, and lab tools.
+- **NEXORANESIA Competition**: Technical mentoring and team preparation for national and international robotics competitions (including WRO, FLL, and RCJ).
+- **NEXORANESIA Solutions**: Institutional STEM lab setup, curriculum licensing, hardware procurement, and teacher training for schools and campuses.
+- **NEXORANESIA Enterprise**: Enterprise IT consulting, custom ERP systems, operational digitalization, and industrial IoT integration.
+
+## Public Pages
+
+- [Home](https://nexoranesia.com/): Overview of the NEXORANESIA ecosystem.
+- [About](https://nexoranesia.com/about): Company profile, mission, and background.
+- [Programs](https://nexoranesia.com/programs): Education and training programs.
+- [Academy](https://nexoranesia.com/academy): Coding, robotics, AI, and IoT courses.
+- [Robotics](https://nexoranesia.com/robotics): Robotics hardware, kits, and prototyping.
+- [Store](https://nexoranesia.com/store): Electronics components and robotics store.
+- [Competition](https://nexoranesia.com/competition): Robotics olympiad and tournament mentorship.
+- [Solutions](https://nexoranesia.com/solutions): School and institutional STEM lab transformation.
+- [Enterprise](https://nexoranesia.com/enterprise): Enterprise IT consulting and custom ERP solutions.
+- [Projects](https://nexoranesia.com/projects): Portfolio of student, robotics, and institutional projects.
+- [Activities](https://nexoranesia.com/activities): Workshops, events, and community activities.
+- [Insights](https://nexoranesia.com/insights): Technical tutorials, education articles, and case studies.
+- [Contact](https://nexoranesia.com/contact): Contact information and inquiry channels (`halo@nexoranesia.com`, Malang, Indonesia).
+
+## Sitemaps
+
+- [Main Sitemap](https://nexoranesia.com/sitemap.xml)
+- [Landing Pages Sitemap Index](https://nexoranesia.com/lp/sitemap-index.xml)
