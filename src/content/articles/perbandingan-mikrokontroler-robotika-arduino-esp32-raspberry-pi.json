@@ -9,7 +9,11 @@
     "raspberry pi pico",
     "mikrokontroler robotika",
     "belajar elektronika",
-    "pemrograman iot"
+    "pemrograman iot",
+    "kursus robotika anak & pelajar",
+    "jasa ekstrakurikuler robotika sekolah",
+    "biaya les robotika & iot",
+    "jual kit robotika pendidikan"
   ],
   "heroImage": "/images/academy/arduino-c.jpg",
   "readTime": "6 Menit Baca",
@@ -103,9 +107,17 @@
     {
       "q": "Bisakah Raspberry Pi Pico menjalankan sistem operasi Linux seperti Raspberry Pi 4?",
       "a": "Tidak. Raspberry Pi Pico adalah mikrokontroler (bare-metal executor), bukan single-board computer (SBC) seperti Raspberry Pi 4/5 yang memiliki OS lengkap."
+    },
+    {
+      "q": "Berapa biaya kursus robotika dan pelatihan IoT di NEXORANESIA?",
+      "a": "Biaya kursus robotika dan IoT disesuaikan dengan jenjang usia, durasi program (reguler, privat, atau bootcamp), serta pilihan paket kit praktikum. Hubungi NEXORANESIA untuk rincian biaya dan jadwal kelas terbaru."
+    },
+    {
+      "q": "Apakah NEXORANESIA menyediakan jasa ekstrakurikuler robotika dan pengadaan kit untuk sekolah?",
+      "a": "Ya, kami melayani program ekstrakurikuler robotika sekolah (SD, SMP, SMA/SMK), pelatihan guru pembina, serta pengadaan kit robotika dan modul kurikulum STEM siap pakai."
     }
   ],
-  "ctaTitle": "Dapatkan Board Mikrokontroler Original & Teruji",
+  "ctaTitle": "Daftar Kursus Robotika, IoT & Pengadaan Lab STEM NEXORANESIA",
   "ctaText": "Kunjungi NEXORANESIA Store untuk pengadaan Arduino, ESP32, sensor modul, dan perlengkapan maker dengan garansi kualitas terpercaya.",
   "publishDate": "14 November 2026",
   "publishedAt": "2026-11-14T07:20:55.640Z"

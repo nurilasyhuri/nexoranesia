@@ -9,7 +9,11 @@
     "wro indonesia",
     "first lego league",
     "mentoring tim robotika",
-    "prestasi sekolah"
+    "prestasi sekolah",
+    "kursus robotika anak & pelajar",
+    "jasa ekstrakurikuler robotika sekolah",
+    "biaya les robotika & iot",
+    "jual kit robotika pendidikan"
   ],
   "heroImage": "/images/hero/slide-3.jpg",
   "readTime": "7 Menit Baca",
@@ -91,9 +95,17 @@
     {
       "q": "Kapan batas usia peserta untuk kategori WRO RoboMission?",
       "a": "Kategori RoboMission terbagi dalam Elementary (usia 8–12), Junior (usia 11–15), dan Senior (usia 14–19 tahun)."
+    },
+    {
+      "q": "Berapa biaya kursus robotika dan pelatihan IoT di NEXORANESIA?",
+      "a": "Biaya kursus robotika dan IoT disesuaikan dengan jenjang usia, durasi program (reguler, privat, atau bootcamp), serta pilihan paket kit praktikum. Hubungi NEXORANESIA untuk rincian biaya dan jadwal kelas terbaru."
+    },
+    {
+      "q": "Apakah NEXORANESIA menyediakan jasa ekstrakurikuler robotika dan pengadaan kit untuk sekolah?",
+      "a": "Ya, kami melayani program ekstrakurikuler robotika sekolah (SD, SMP, SMA/SMK), pelatihan guru pembina, serta pengadaan kit robotika dan modul kurikulum STEM siap pakai."
     }
   ],
-  "ctaTitle": "Ingin Sekolah Anda Memiliki Tim Robotika Juara Olimpiade?",
+  "ctaTitle": "Daftar Kursus Robotika, IoT & Pengadaan Lab STEM NEXORANESIA",
   "ctaText": "Program NEXORANESIA Competition menyediakan kurikulum intensif, simulasi arena standar internasional, dan mentoring dari pelatih berpengalaman kejuaraan dunia.",
   "publishDate": "14 November 2026",
   "publishedAt": "2026-11-14T07:20:55.640Z"

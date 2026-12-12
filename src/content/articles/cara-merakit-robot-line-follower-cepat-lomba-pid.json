@@ -9,7 +9,11 @@
     "algoritma pid line follower",
     "merakit robot lomba",
     "tuning motor dc",
-    "sensor photodioda"
+    "sensor photodioda",
+    "kursus robotika anak & pelajar",
+    "jasa ekstrakurikuler robotika sekolah",
+    "biaya les robotika & iot",
+    "jual kit robotika pendidikan"
   ],
   "heroImage": "/images/academy/amr-rover.jpg",
   "readTime": "8 Menit Baca",
@@ -89,9 +93,17 @@
     {
       "q": "Berapa jarak ideal sensor ke permukaan lantai?",
       "a": "Jarak optimal array sensor photodioda ke permukaan karpet vinyl adalah 3 mm hingga 5 mm, dilengkapi tirai pelindung karet agar tidak terganggu lampu sorot panggung."
+    },
+    {
+      "q": "Berapa biaya kursus robotika dan pelatihan IoT di NEXORANESIA?",
+      "a": "Biaya kursus robotika dan IoT disesuaikan dengan jenjang usia, durasi program (reguler, privat, atau bootcamp), serta pilihan paket kit praktikum. Hubungi NEXORANESIA untuk rincian biaya dan jadwal kelas terbaru."
+    },
+    {
+      "q": "Apakah NEXORANESIA menyediakan jasa ekstrakurikuler robotika dan pengadaan kit untuk sekolah?",
+      "a": "Ya, kami melayani program ekstrakurikuler robotika sekolah (SD, SMP, SMA/SMK), pelatihan guru pembina, serta pengadaan kit robotika dan modul kurikulum STEM siap pakai."
     }
   ],
-  "ctaTitle": "Butuh Kit Line Follower Siap Lomba & Bimbingan Teknis?",
+  "ctaTitle": "Daftar Kursus Robotika, IoT & Pengadaan Lab STEM NEXORANESIA",
   "ctaText": "Dapatkan Nexoranesia Apex Line Follower Kit di NEXORANESIA Store lengkap dengan skematik PCB presisi dan source code tuning PID teruji.",
   "publishDate": "14 November 2026",
   "publishedAt": "2026-11-14T07:20:55.640Z"

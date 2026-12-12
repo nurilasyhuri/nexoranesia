@@ -9,7 +9,11 @@
     "python opencv",
     "google mediapipe",
     "computer vision pemula",
-    "ai untuk anak"
+    "ai untuk anak",
+    "kursus coding & ai pelajar",
+    "bootcamp python & gamedev anak",
+    "les pemrograman online offline",
+    "biaya kursus coding remaja"
   ],
   "heroImage": "/images/academy/python-ai.jpg",
   "readTime": "7 Menit Baca",
@@ -89,9 +93,17 @@
     {
       "q": "Bagaimana cara menghubungkan deteksi gestur Python ke robot Arduino?",
       "a": "Siswa dapat mengirimkan sinyal perintah karakter lewat komunikasi serial (kabel USB atau Bluetooth) menggunakan pustaka pyserial di Python ke port mikrokontroler."
+    },
+    {
+      "q": "Bagaimana cara mendaftar kursus coding, Python, dan AI untuk pelajar di NEXORANESIA?",
+      "a": "Pendaftaran dapat dilakukan langsung melalui konsultasi dengan tim akademik NEXORANESIA untuk menentukan level kelas yang sesuai usia serta jadwal belajar online maupun tatap muka."
+    },
+    {
+      "q": "Apakah pemula tanpa pengalaman pemrograman bisa ikut kelas coding & AI?",
+      "a": "Tentu bisa. Kurikulum NEXORANESIA dirancang bertahap dari dasar logika hingga proyek nyata seperti aplikasi AI, game interaktif, dan portofolio siap lomba."
     }
   ],
-  "ctaTitle": "Tertarik Belajar Coding Python & Machine Learning?",
+  "ctaTitle": "Daftar Kursus Coding, AI & GameDev Pelajar di NEXORANESIA",
   "ctaText": "Ikuti kursus Python & AI Junior di NEXORANESIA Academy. Siswa diajak praktik membangun proyek computer vision, deteksi wajah, dan integrasi robot nyata.",
   "publishDate": "14 November 2026",
   "publishedAt": "2026-11-14T07:20:55.640Z"

@@ -9,7 +9,11 @@
     "lego education",
     "explorer kit",
     "mainan edukasi stem",
-    "hadiah edukatif anak"
+    "hadiah edukatif anak",
+    "kursus robotika anak & pelajar",
+    "jasa ekstrakurikuler robotika sekolah",
+    "biaya les robotika & iot",
+    "jual kit robotika pendidikan"
   ],
   "heroImage": "/images/academy/robotics-kids.jpg",
   "readTime": "6 Menit Baca",
@@ -95,6 +99,14 @@
     {
       "q": "Berapa lama rata-rata anak dapat menyelesaikan satu proyek robot?",
       "a": "Untuk proyek pemula, rata-rata anak membutuhkan waktu 45 hingga 90 menit untuk merakit sasis dan memasukkan kode program pertama."
+    },
+    {
+      "q": "Berapa biaya kursus robotika dan pelatihan IoT di NEXORANESIA?",
+      "a": "Biaya kursus robotika dan IoT disesuaikan dengan jenjang usia, durasi program (reguler, privat, atau bootcamp), serta pilihan paket kit praktikum. Hubungi NEXORANESIA untuk rincian biaya dan jadwal kelas terbaru."
+    },
+    {
+      "q": "Apakah NEXORANESIA menyediakan jasa ekstrakurikuler robotika dan pengadaan kit untuk sekolah?",
+      "a": "Ya, kami melayani program ekstrakurikuler robotika sekolah (SD, SMP, SMA/SMK), pelatihan guru pembina, serta pengadaan kit robotika dan modul kurikulum STEM siap pakai."
     }
   ],
   "ctaTitle": "Mulai Petualangan Teknologi Anak Anda Hari Ini",

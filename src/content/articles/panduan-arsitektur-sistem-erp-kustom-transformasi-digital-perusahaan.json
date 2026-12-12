@@ -14,7 +14,11 @@
     "arsitektur software pabrik",
     "wms gudang logistik",
     "transformasi digital perusahaan",
-    "integrasi iot industri"
+    "integrasi iot industri",
+    "kursus robotika anak & pelajar",
+    "jasa ekstrakurikuler robotika sekolah",
+    "biaya les robotika & iot",
+    "jual kit robotika pendidikan"
   ],
   "heroImage": "/images/academy/amr-rover.jpg",
   "readTime": "8 Menit Baca",
@@ -104,8 +108,16 @@
     {
       "q": "Mengapa integrasi hardware IoT menjadi keunggulan penting dalam sistem ERP modern?",
       "a": "Karena titik kebocoran data operasional terbesar biasanya terjadi pada proses transfer dari dunia fisik ke layar komputer (misal: salah ketik berat timbangan, salah catat jumlah palet, titip absen). Menghubungkan sensor perangkat keras secara langsung ke database ERP meniadakan celah kecurangan dan human error."
+    },
+    {
+      "q": "Berapa biaya kursus robotika dan pelatihan IoT di NEXORANESIA?",
+      "a": "Biaya kursus robotika dan IoT disesuaikan dengan jenjang usia, durasi program (reguler, privat, atau bootcamp), serta pilihan paket kit praktikum. Hubungi NEXORANESIA untuk rincian biaya dan jadwal kelas terbaru."
+    },
+    {
+      "q": "Apakah NEXORANESIA menyediakan jasa ekstrakurikuler robotika dan pengadaan kit untuk sekolah?",
+      "a": "Ya, kami melayani program ekstrakurikuler robotika sekolah (SD, SMP, SMA/SMK), pelatihan guru pembina, serta pengadaan kit robotika dan modul kurikulum STEM siap pakai."
     }
   ],
-  "ctaTitle": "Siap Merancang Sistem ERP Kustom Tanpa Biaya Lisensi Kaku?",
+  "ctaTitle": "Daftar Kursus Robotika, IoT & Pengadaan Lab STEM NEXORANESIA",
   "ctaText": "Diskusikan roadmap digitalisasi dan tantangan operasional perusahaan Anda bersama Principal Systems Architect NEXORANESIA Enterprise untuk mendapatkan analisis kebutuhan dan estimasi arsitektur komprehensif."
 }

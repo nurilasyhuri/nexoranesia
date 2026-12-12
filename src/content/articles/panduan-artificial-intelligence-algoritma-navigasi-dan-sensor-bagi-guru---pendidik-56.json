@@ -9,7 +9,11 @@
     "belajar robotika",
     "coding anak",
     "stem edukasi",
-    "manajerial & pedagogi"
+    "manajerial & pedagogi",
+    "kursus robotika anak & pelajar",
+    "jasa ekstrakurikuler robotika sekolah",
+    "biaya les robotika & iot",
+    "jual kit robotika pendidikan"
   ],
   "heroImage": "/images/academy/python-ai.jpg",
   "readTime": "6 Menit Baca",
@@ -83,9 +87,17 @@
     {
       "q": "Apakah modul praktikum ini cocok untuk sekolah yang baru pertama kali memulai program robotika?",
       "a": "Sangat cocok. Struktur kurikulum NEXORANESIA dirancang bertingkat dengan scaffolding lengkap, sehingga sekolah dapat memulai dari tingkat pemula dengan percaya diri."
+    },
+    {
+      "q": "Berapa biaya kursus robotika dan pelatihan IoT di NEXORANESIA?",
+      "a": "Biaya kursus robotika dan IoT disesuaikan dengan jenjang usia, durasi program (reguler, privat, atau bootcamp), serta pilihan paket kit praktikum. Hubungi NEXORANESIA untuk rincian biaya dan jadwal kelas terbaru."
+    },
+    {
+      "q": "Apakah NEXORANESIA menyediakan jasa ekstrakurikuler robotika dan pengadaan kit untuk sekolah?",
+      "a": "Ya, kami melayani program ekstrakurikuler robotika sekolah (SD, SMP, SMA/SMK), pelatihan guru pembina, serta pengadaan kit robotika dan modul kurikulum STEM siap pakai."
     }
   ],
-  "ctaTitle": "Tingkatkan Kualitas Pembelajaran Teknologi di Sekolah Anda",
+  "ctaTitle": "Daftar Kursus Robotika, IoT & Pengadaan Lab STEM NEXORANESIA",
   "ctaText": "NEXORANESIA siap mendampingi sekolah, guru, dan orang tua menghadirkan pendidikan coding, robotika, dan AI terbaik. Hubungi tim kami untuk konsultasi kurikulum dan kemitraan.",
   "publishDate": "23 November 2026",
   "publishedAt": "2026-11-23T03:51:14.368Z"

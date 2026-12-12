@@ -14,7 +14,11 @@
     "belajar bikin game scratch",
     "kelas roblox studio anak",
     "kursus game developer pemula",
-    "edukasi stem anak"
+    "edukasi stem anak",
+    "kursus coding & ai pelajar",
+    "bootcamp python & gamedev anak",
+    "les pemrograman online offline",
+    "biaya kursus coding remaja"
   ],
   "heroImage": "/images/academy/scratch-coding.jpg",
   "readTime": "8 Menit Baca",
@@ -103,8 +107,16 @@
     {
       "q": "Berapa lama waktu yang dibutuhkan seorang anak sampai bisa membuat game pertama mereka?",
       "a": "Pada metode berbasis proyek NEXORANESIA Academy, di pertemuan pertama (sesi 90 menit) anak sudah berhasil membuat dan memainkan game mini perdana mereka! Keberhasilan cepat ini membangun rasa percaya diri yang tinggi untuk mempelajari modul logika yang lebih dalam."
+    },
+    {
+      "q": "Bagaimana cara mendaftar kursus coding, Python, dan AI untuk pelajar di NEXORANESIA?",
+      "a": "Pendaftaran dapat dilakukan langsung melalui konsultasi dengan tim akademik NEXORANESIA untuk menentukan level kelas yang sesuai usia serta jadwal belajar online maupun tatap muka."
+    },
+    {
+      "q": "Apakah pemula tanpa pengalaman pemrograman bisa ikut kelas coding & AI?",
+      "a": "Tentu bisa. Kurikulum NEXORANESIA dirancang bertahap dari dasar logika hingga proyek nyata seperti aplikasi AI, game interaktif, dan portofolio siap lomba."
     }
   ],
-  "ctaTitle": "Ubah Waktu Layar Anak Menjadi Portofolio Kreator Masa Depan",
+  "ctaTitle": "Daftar Kursus Coding, AI & GameDev Pelajar di NEXORANESIA",
   "ctaText": "Daftarkan putra-putri Anda pada kelas Pelatihan Coding & Game Edukasi NEXORANESIA Academy. Tersedia opsi kelas privat tatap muka dan kelas online interaktif seluruh Indonesia."
 }

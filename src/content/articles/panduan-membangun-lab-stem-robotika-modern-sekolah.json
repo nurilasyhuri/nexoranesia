@@ -9,7 +9,11 @@
     "laboratorium robotika",
     "kurikulum stem",
     "pelatihan guru robotika",
-    "fasilitas sekolah unggulan"
+    "fasilitas sekolah unggulan",
+    "kursus robotika anak & pelajar",
+    "jasa ekstrakurikuler robotika sekolah",
+    "biaya les robotika & iot",
+    "jual kit robotika pendidikan"
   ],
   "heroImage": "/images/hero/slide-2.jpg",
   "readTime": "7 Menit Baca",
@@ -89,6 +93,14 @@
     {
       "q": "Apakah NEXORANESIA bisa menyediakan instruktur eksternal jika sekolah belum memiliki guru khusus?",
       "a": "Bisa. Kami memiliki program Kemitraan Ekstrakurikuler di mana instruktur bersertifikasi dari NEXORANESIA hadir langsung setiap minggu untuk membimbing siswa di sekolah mitra."
+    },
+    {
+      "q": "Berapa biaya kursus robotika dan pelatihan IoT di NEXORANESIA?",
+      "a": "Biaya kursus robotika dan IoT disesuaikan dengan jenjang usia, durasi program (reguler, privat, atau bootcamp), serta pilihan paket kit praktikum. Hubungi NEXORANESIA untuk rincian biaya dan jadwal kelas terbaru."
+    },
+    {
+      "q": "Apakah NEXORANESIA menyediakan jasa ekstrakurikuler robotika dan pengadaan kit untuk sekolah?",
+      "a": "Ya, kami melayani program ekstrakurikuler robotika sekolah (SD, SMP, SMA/SMK), pelatihan guru pembina, serta pengadaan kit robotika dan modul kurikulum STEM siap pakai."
     }
   ],
   "ctaTitle": "Konsultasikan Pendirian Lab STEM di Sekolah Anda",

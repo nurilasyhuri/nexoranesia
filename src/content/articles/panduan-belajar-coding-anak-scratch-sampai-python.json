@@ -9,7 +9,11 @@
     "belajar scratch 3.0",
     "python untuk pemula",
     "computational thinking",
-    "kurikulum coding"
+    "kurikulum coding",
+    "kursus coding & ai pelajar",
+    "bootcamp python & gamedev anak",
+    "les pemrograman online offline",
+    "biaya kursus coding remaja"
   ],
   "heroImage": "/images/academy/scratch-coding.jpg",
   "readTime": "6 Menit Baca",
@@ -88,9 +92,17 @@
     {
       "q": "Berapa durasi ideal anak belajar coding dalam satu minggu?",
       "a": "Satu hingga dua sesi terstruktur per minggu (masing-masing 90 menit) sudah sangat efektif untuk mengasah konsentrasi tanpa menimbulkan kejenuhan di depan layar."
+    },
+    {
+      "q": "Bagaimana cara mendaftar kursus coding, Python, dan AI untuk pelajar di NEXORANESIA?",
+      "a": "Pendaftaran dapat dilakukan langsung melalui konsultasi dengan tim akademik NEXORANESIA untuk menentukan level kelas yang sesuai usia serta jadwal belajar online maupun tatap muka."
+    },
+    {
+      "q": "Apakah pemula tanpa pengalaman pemrograman bisa ikut kelas coding & AI?",
+      "a": "Tentu bisa. Kurikulum NEXORANESIA dirancang bertahap dari dasar logika hingga proyek nyata seperti aplikasi AI, game interaktif, dan portofolio siap lomba."
     }
   ],
-  "ctaTitle": "Ingin Anak Anda Belajar Coding dengan Kurikulum Terarah?",
+  "ctaTitle": "Daftar Kursus Coding, AI & GameDev Pelajar di NEXORANESIA",
   "ctaText": "Daftarkan putra-putri Anda dalam sesi Free Trial Class di NEXORANESIA Academy. Fasilitas lab berstandar internasional dengan mentor berpengalaman.",
   "publishDate": "14 November 2026",
   "publishedAt": "2026-11-14T07:20:55.640Z"

@@ -2,6 +2,91 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+// --- Buying Keyword Enrichment (auto-injected) ---
+const __BUYING_KW_RULES = [
+  {
+    "pattern": "robot|line follower|sumo|arduino|esp32|iot|mikrokontroler",
+    "tags": [
+      "kursus robotika anak & pelajar",
+      "jasa ekstrakurikuler robotika sekolah",
+      "biaya les robotika & iot",
+      "jual kit robotika pendidikan"
+    ],
+    "ctaTitle": "Daftar Kursus Robotika, IoT & Pengadaan Lab STEM NEXORANESIA",
+    "ctaText": "Ingin mendaftarkan anak ke kelas kursus robotika & IoT atau membutuhkan jasa pembinaan ekstrakurikuler dan kit robotika untuk sekolah? Konsultasikan jadwal kelas, biaya kursus, dan paket pelatihan bersama tim NEXORANESIA.",
+    "faqs": [
+      {
+        "q": "Berapa biaya kursus robotika dan pelatihan IoT di NEXORANESIA?",
+        "a": "Biaya kursus robotika dan IoT disesuaikan dengan jenjang usia, durasi program (reguler, privat, atau bootcamp), serta pilihan paket kit praktikum. Hubungi NEXORANESIA untuk rincian biaya dan jadwal kelas terbaru."
+      },
+      {
+        "q": "Apakah NEXORANESIA menyediakan jasa ekstrakurikuler robotika dan pengadaan kit untuk sekolah?",
+        "a": "Ya, kami melayani program ekstrakurikuler robotika sekolah (SD, SMP, SMA/SMK), pelatihan guru pembina, serta pengadaan kit robotika dan modul kurikulum STEM siap pakai."
+      }
+    ]
+  },
+  {
+    "pattern": "ai|artificial intelligence|python|machine learning|computer vision|coding|gamedev|game",
+    "tags": [
+      "kursus coding & ai pelajar",
+      "bootcamp python & gamedev anak",
+      "les pemrograman online offline",
+      "biaya kursus coding remaja"
+    ],
+    "ctaTitle": "Daftar Kursus Coding, AI & GameDev Pelajar di NEXORANESIA",
+    "ctaText": "Siapkan generasi muda menguasai teknologi masa depan melalui program kursus coding, pelatihan Artificial Intelligence (AI), dan kelas GameDev berbasis proyek nyata di NEXORANESIA. Tersedia kelas reguler, privat, dan kemitraan sekolah.",
+    "faqs": [
+      {
+        "q": "Bagaimana cara mendaftar kursus coding, Python, dan AI untuk pelajar di NEXORANESIA?",
+        "a": "Pendaftaran dapat dilakukan langsung melalui konsultasi dengan tim akademik NEXORANESIA untuk menentukan level kelas yang sesuai usia serta jadwal belajar online maupun tatap muka."
+      },
+      {
+        "q": "Apakah pemula tanpa pengalaman pemrograman bisa ikut kelas coding & AI?",
+        "a": "Tentu bisa. Kurikulum NEXORANESIA dirancang bertahap dari dasar logika hingga proyek nyata seperti aplikasi AI, game interaktif, dan portofolio siap lomba."
+      }
+    ]
+  },
+  {
+    "pattern": ".*",
+    "tags": [
+      "kursus stem & robotika indonesia",
+      "pelatihan teknologi pelajar",
+      "jasa kurikulum lab stem sekolah",
+      "daftar kelas nexoranesia"
+    ],
+    "ctaTitle": "Konsultasi Program Kursus STEM, Coding & Robotika NEXORANESIA",
+    "ctaText": "Cari lembaga kursus STEM, pelatihan persiapan olimpiade robotika, atau vendor pengadaan lab STEM sekolah? Tim NEXORANESIA siap membantu mulai dari pendaftaran siswa hingga paket kemitraan institusi pendidikan.",
+    "faqs": [
+      {
+        "q": "Program pelatihan apa saja yang tersedia di NEXORANESIA?",
+        "a": "NEXORANESIA menyediakan kursus robotika, coding, Artificial Intelligence (AI), Internet of Things (IoT), GameDev, bimbingan lomba/olimpiade, serta jasa pendirian ekstrakurikuler dan lab STEM sekolah."
+      },
+      {
+        "q": "Apakah tersedia kelas trial atau konsultasi kurikulum sebelum mendaftar?",
+        "a": "Ya, orang tua maupun pihak sekolah dapat berkonsultasi mengenai silabus, biaya program, dan jadwal kelas percobaan bersama tim NEXORANESIA."
+      }
+    ]
+  }
+];
+function __enrichBuyingKeywordsJson(data) {
+  const combined = `${data.slug || ''} ${data.category || ''} ${data.title || ''} ${(data.tags || []).join(' ')}`;
+  const rule = __BUYING_KW_RULES.find((r) => new RegExp(r.pattern, 'i').test(combined)) || __BUYING_KW_RULES[__BUYING_KW_RULES.length - 1];
+  const existingTags = Array.isArray(data.tags) ? data.tags : [];
+  const lowerTags = new Set(existingTags.map((t) => t.toLowerCase()));
+  const newTags = rule.tags.filter((t) => !lowerTags.has(t.toLowerCase()));
+  const existingFaqs = Array.isArray(data.faqs) ? data.faqs : [];
+  const existingQs = new Set(existingFaqs.map((f) => (f.q || '').toLowerCase()));
+  const newFaqs = rule.faqs.filter((f) => !existingQs.has(f.q.toLowerCase()));
+  return {
+    ...data,
+    tags: [...existingTags, ...newTags],
+    faqs: [...existingFaqs, ...newFaqs],
+    ctaTitle: data.ctaTitle && /kursus|daftar|akses|gabung|konsultasi|mulai/i.test(data.ctaTitle) ? data.ctaTitle : rule.ctaTitle,
+    ctaText: data.ctaText && data.ctaText.length >= 60 ? data.ctaText : rule.ctaText,
+  };
+}
+
+
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const projectRoot = path.resolve(__dirname, '..');
@@ -505,7 +590,7 @@ function main() {
       publishedAt: todayIso
     };
 
-    fs.writeFileSync(filePath, JSON.stringify(payload, null, 2), 'utf8');
+    fs.writeFileSync(filePath, JSON.stringify(__enrichBuyingKeywordsJson(payload), null, 2), 'utf8');
     console.log(`[Berhasil] Dibuat: ${art.slug}.json -> "${art.title}"`);
     createdCount++;
   }
