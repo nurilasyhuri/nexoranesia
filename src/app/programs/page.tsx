@@ -68,7 +68,7 @@ export default function ProgramsPage() {
             </div>
 
             <h1 className="font-extrabold text-3xl sm:text-5xl text-[#3A1E1A] tracking-tight leading-tight">
-              Kurikulum Holistik: Coding, Robotika & Kecerdasan Buatan
+              Daftar Kursus &amp; Les Coding, Robotika &amp; AI Anak/Remaja
             </h1>
 
             <p className="text-sm sm:text-base text-[#63544F] max-w-2xl mx-auto leading-relaxed">

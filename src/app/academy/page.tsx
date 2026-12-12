@@ -68,7 +68,7 @@ export default function AcademyPage() {
             </div>
 
             <h1 className="font-extrabold text-3xl sm:text-5xl text-slate-900 tracking-tight">
-              Katalog Program Kursus & Inkubasi Talenta
+              Katalog &amp; Biaya Program Kursus Coding, AI &amp; Robotika
             </h1>
 
             <p className="text-sm sm:text-base text-slate-600 max-w-2xl mx-auto leading-relaxed">

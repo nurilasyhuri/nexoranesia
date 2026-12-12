@@ -7,14 +7,14 @@ import { InsightsContent } from '@/components/InsightsContent';
 import { BookOpen } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Artikel & Panduan Robotika - NEXORANESIA',
+  title: 'Info Kursus Robotika, Biaya Kelas Coding & Kit STEM - NEXORANESIA',
   description:
     'Pusat edukasi dan panduan praktis coding anak, perakitan robotika, tuning PID, artificial intelligence, persiapan olimpiade WRO, dan pembangunan lab STEM sekolah.',
   alternates: {
     canonical: 'https://nexoranesia.com/insights',
   },
   openGraph: {
-    title: 'Artikel & Panduan Robotika - NEXORANESIA',
+    title: 'Info Kursus Robotika, Biaya Kelas Coding & Kit STEM - NEXORANESIA',
     description:
       'Panduan mendalam tentang coding anak, tutorial merakit robot pemula, machine learning, kiat juara olimpiade, hingga strategi mendirikan Lab STEM sekolah.',
     url: 'https://nexoranesia.com/insights',
@@ -39,7 +39,7 @@ export default function InsightsPage() {
             </p>
 
             <h1 className="font-editorial font-extrabold text-3xl sm:text-5xl text-[#3A1E1A] tracking-tight">
-              Artikel &amp; Panduan Robotika
+              Info Kursus Robotika, Kelas Coding &amp; Kit STEM
             </h1>
 
             <p className="text-sm sm:text-base text-[#63544F] max-w-2xl mx-auto leading-relaxed">

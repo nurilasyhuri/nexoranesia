@@ -34,7 +34,7 @@ export default function CompetitionPage() {
             </div>
 
             <h1 className="font-extrabold text-3xl sm:text-5xl text-slate-900 tracking-tight">
-              Mentoring & Pendampingan Kompetisi Robotika
+              Jasa Mentoring &amp; Pelatihan Olimpiade Robotika (WRO, FLL, RCJ)
             </h1>
 
             <p className="text-sm sm:text-base text-slate-600 max-w-2xl mx-auto leading-relaxed">

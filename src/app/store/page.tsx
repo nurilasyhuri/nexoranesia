@@ -59,7 +59,7 @@ export default function StorePage() {
             </div>
 
             <h1 className="font-extrabold text-3xl sm:text-5xl text-slate-900 tracking-tight">
-              Toko Kit Robotika, Komponen & Perkakas
+              Supplier &amp; Toko Jual Kit Robotika, Arduino, ESP32 &amp; Sensor
             </h1>
 
             <p className="text-sm sm:text-base text-slate-600 max-w-2xl mx-auto leading-relaxed">

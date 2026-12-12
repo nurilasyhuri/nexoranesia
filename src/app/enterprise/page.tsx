@@ -77,7 +77,7 @@ export default function EnterprisePage() {
             </div>
 
             <h1 className="font-extrabold text-3xl sm:text-5xl lg:text-6xl text-white tracking-tight max-w-4xl mx-auto leading-tight">
-              Arsitektur Sistem IT & Solusi ERP Kustom Skala Enterprise
+              Jasa Pembuatan Software ERP, Aplikasi &amp; Sistem IT Custom Enterprise
             </h1>
 
             <p className="text-base sm:text-lg text-[#EDE6DD] max-w-3xl mx-auto leading-relaxed">

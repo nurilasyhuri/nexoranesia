@@ -26,21 +26,21 @@ import {
 
 const heroSlides = [
   {
-    title: 'NEXORANESIA ROBOTICS',
+    title: 'KURSUS ROBOTIKA, CODING & JUAL KIT STEM',
     description:
       'Membangun generasi inovator masa depan melalui pembelajaran Coding, Robotika, dan Kecerdasan Buatan.',
     image: '/images/hero/slide-1.jpg',
     alt: 'Laboratorium Perakitan Robotika dan STEM NEXORANESIA',
   },
   {
-    title: 'KURSUS CODING & ROBOTIKA',
+    title: 'LES CODING, AI & BOOTCAMP ROBOTIKA ANAK',
     description:
       'Dari Scratch visual programming hingga mikrokontroler fisik yang ramah anak, terstruktur, dan aplikatif.',
     image: '/images/hero/slide-2.jpg',
     alt: 'Inovasi Robot Otonom dan AI NEXORANESIA',
   },
   {
-    title: 'MENTORING KOMPETISI DUNIA',
+    title: 'JASA EKSTRAKURIKULER & LAB STEM SEKOLAH',
     description:
       'Bimbingan intensif persiapan kejuaraan robotika nasional hingga tingkat internasional bersama tim mentor berpengalaman.',
     image: '/images/hero/slide-3.jpg',
@@ -253,7 +253,7 @@ export default function HomePage() {
             {/* Header */}
             <div className="max-w-3xl mb-12 sm:mb-16">
               <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#3A1E1A] tracking-tight leading-[1.15]">
-                Bukan Sekadar Belajar Teknologi, <span className="text-[#FF7A3D]">Tetapi Menciptakan Masa Depan.</span>
+                Kursus Robotika, Les Coding &amp; <span className="text-[#FF7A3D]">Supplier Kit STEM Terlengkap.</span>
               </h2>
               <p className="text-sm sm:text-base text-[#63544F] mt-4 leading-relaxed">
                 NEXORANESIA menghadirkan pengalaman belajar teknologi yang menggabungkan kreativitas, eksplorasi, praktik langsung, dan inovasi. Kami membantu generasi muda mengembangkan kemampuan untuk memahami teknologi, membangun karya, dan menghadirkan solusi nyata bagi masa depan.
@@ -411,7 +411,7 @@ export default function HomePage() {
                   </div>
                   
                   <h2 className="font-editorial font-extrabold text-3xl sm:text-4xl lg:text-5xl text-[#3A1E1A] tracking-tight leading-tight">
-                    Jelajahi <span className="text-[#FF7A3D] relative inline-block">Kelas Favoritmu!
+                    Daftar <span className="text-[#FF7A3D] relative inline-block">Kelas Kursus Favorit!
                       <svg className="absolute -bottom-2 left-0 w-full h-3 text-[#FFD25D]" viewBox="0 0 100 12" preserveAspectRatio="none" fill="none">
                         <path d="M0,8 Q50,0 100,8" stroke="currentColor" strokeWidth="5" strokeLinecap="round" />
                       </svg>
@@ -657,7 +657,7 @@ export default function HomePage() {
         <section id="contact" className="py-20 bg-[#251310] text-white border-t border-[#3A1E1A]">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-5">
             <h2 className="text-3xl sm:text-5xl font-extrabold text-white tracking-tight">
-              Siap Mengembangkan Potensi Putra-Putri Anda?
+              Daftar Kursus Robotika, Coding &amp; Pengadaan Lab STEM Sekolah
             </h2>
 
             <p className="text-sm sm:text-base text-stone-300 max-w-xl mx-auto leading-relaxed">

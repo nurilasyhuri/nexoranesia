@@ -39,7 +39,7 @@ export default function SolutionsPage() {
             </div>
 
             <h1 className="font-extrabold text-3xl sm:text-5xl text-slate-900 tracking-tight">
-              Solusi Transformasi Laboratorium STEM & Robotika
+              Vendor Jasa Pembuatan Lab STEM &amp; Ekstrakurikuler Robotika Sekolah
             </h1>
 
             <p className="text-sm sm:text-base text-slate-600 max-w-2xl mx-auto leading-relaxed">
