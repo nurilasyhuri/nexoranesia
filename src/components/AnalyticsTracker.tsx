@@ -1,7 +1,10 @@
 'use client';
 
 import { useEffect } from 'react';
+import Script from 'next/script';
 import { classifyReferral } from '@/utils/aiReferral';
+
+const ga4Id = (process.env.NEXT_PUBLIC_GA4_ID || '').trim();
 
 function emitEvent(eventName: string, params: Record<string, string>) {
   const win = window as unknown as {
@@ -72,5 +75,21 @@ export function AnalyticsTracker() {
     return () => document.removeEventListener('click', onClick);
   }, []);
 
-  return null;
+  if (!ga4Id) return null;
+
+  return (
+    <>
+      <Script
+        src={`https://www.googletagmanager.com/gtag/js?id=${ga4Id}`}
+        strategy="afterInteractive"
+      />
+      <Script id="nexora-ga4-init" strategy="afterInteractive">
+        {`window.dataLayer = window.dataLayer || [];
+function gtag(){window.dataLayer.push(arguments);}
+window.gtag = window.gtag || gtag;
+gtag('js', new Date());
+gtag('config', '${ga4Id}', { send_page_view: true });`}
+      </Script>
+    </>
+  );
 }
