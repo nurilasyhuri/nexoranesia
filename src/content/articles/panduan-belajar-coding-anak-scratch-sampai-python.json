@@ -2,7 +2,7 @@
   "slug": "panduan-belajar-coding-anak-scratch-sampai-python",
   "title": "Bootcamp STEM & IoT Pelajar: Belajar Coding Anak dari Nol: Tahapan dari Scratch Visual Hingga Sintaks Python",
   "seoTitle": "Panduan Belajar Coding Anak dari Scratch ke Python",
-  "description": "Panduan terstruktur mengenalkan coding pada anak usia 6-15 tahun. Alur belajar computational thinking, logika blok Scratch 3.0, hingga transisi ke Python nyata.",
+  "description": "Panduan terstruktur mengenalkan coding pada anak usia 6-15 tahun. Alur belajar computational thinking, logika blok Scratch 3.0, hingga transisi ke.",
   "category": "Coding",
   "tags": [
     "coding anak",
@@ -105,5 +105,7 @@
   "ctaTitle": "Daftar Kursus Coding, AI & GameDev Pelajar di NEXORANESIA",
   "ctaText": "Daftarkan putra-putri Anda dalam sesi Free Trial Class di NEXORANESIA Academy. Fasilitas lab berstandar internasional dengan mentor berpengalaman.",
   "publishDate": "14 November 2026",
-  "publishedAt": "2026-11-14T07:20:55.640Z"
+  "publishedAt": "2026-11-14T07:20:55.640Z",
+  "quickAnswer": "Tahapan ideal belajar coding anak dimulai dari Scratch block programming (usia 7–10 tahun) untuk membangun logika loop dan kondisi tanpa takut salah ketik, berlanjut ke Roblox/HTML-JS (11–13 tahun), lalu Python & AI (14+ tahun).",
+  "updatedAt": "2026-12-15"
 }

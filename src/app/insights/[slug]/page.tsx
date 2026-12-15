@@ -97,11 +97,11 @@ export default async function ArticleDetailPage({ params }: Props) {
     description: article.description,
     image: `https://nexoranesia.com${article.heroImage || '/images/hero/slide-1.jpg'}`,
     datePublished: article.publishedAt,
-    dateModified: article.publishedAt,
+    dateModified: article.updatedAt || article.publishedAt,
     author: {
-      '@type': 'Person',
+      '@type': /^(tim|team|nexoranesia)/i.test(article.author || '') ? 'Organization' : 'Person',
       name: article.author,
-      jobTitle: article.authorRole,
+      ...( /^(tim|team|nexoranesia)/i.test(article.author || '') ? { url: 'https://nexoranesia.com/about' } : { jobTitle: article.authorRole } ),
     },
     publisher: {
       '@type': 'Organization',
@@ -252,6 +252,21 @@ export default async function ArticleDetailPage({ params }: Props) {
                   priority
                 />
               </div>
+            )}
+
+            {/* Answer-First Summary (GEO) */}
+            {article.quickAnswer && (
+              <section
+                aria-label="Jawaban Singkat"
+                className="p-6 sm:p-8 rounded-3xl bg-[#FFF7ED] border-2 border-[#FF7A3D]/30 space-y-2.5"
+              >
+                <h2 className="text-xs font-extrabold uppercase tracking-wider text-[#C2410C]">
+                  Jawaban Singkat
+                </h2>
+                <p className="text-base sm:text-lg text-[#3A1E1A] leading-relaxed font-semibold">
+                  {article.quickAnswer}
+                </p>
+              </section>
             )}
 
             {/* Intro Lead */}

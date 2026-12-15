@@ -2,7 +2,7 @@
   "slug": "panduan-arsitektur-sistem-erp-kustom-transformasi-digital-perusahaan",
   "title": "Jasa Pembuatan Software ERP Custom: Arsitektur Sistem ERP Kustom: Strategi Transformasi Digital & Efisiensi Operasional Korporasi Tanpa Biaya Lisensi Kaku",
   "seoTitle": "Panduan Arsitektur Sistem ERP Kustom & IT Konsultan Enterprise Indonesia",
-  "description": "Panduan komprehensif bagi Direktur & Head of IT dalam merancang sistem ERP kustom, WMS multi-gudang, otomatisasi akuntansi, integrasi IoT mesin pabrik, dan eliminasi biaya lisensi per-user.",
+  "description": "Panduan komprehensif bagi Direktur & Head of IT dalam merancang sistem ERP kustom, WMS multi-gudang, otomatisasi akuntansi, integrasi IoT mesin pabrik.",
   "publishDate": "25 November 2026",
   "publishedAt": "2026-11-25T08:42:00.000Z",
   "author": "Tim Enterprise Solutions NEXORANESIA",
@@ -119,5 +119,7 @@
     }
   ],
   "ctaTitle": "Daftar Kursus Robotika, IoT & Pengadaan Lab STEM NEXORANESIA",
-  "ctaText": "Diskusikan roadmap digitalisasi dan tantangan operasional perusahaan Anda bersama Principal Systems Architect NEXORANESIA Enterprise untuk mendapatkan analisis kebutuhan dan estimasi arsitektur komprehensif."
+  "ctaText": "Diskusikan roadmap digitalisasi dan tantangan operasional perusahaan Anda bersama Principal Systems Architect NEXORANESIA Enterprise untuk mendapatkan analisis kebutuhan dan estimasi arsitektur komprehensif.",
+  "quickAnswer": "Sistem ERP custom modular memungkinkan perusahaan manufaktur, distribusi, dan jasa menyatukan inventori, keuangan, produksi, dan CRM sesuai SOP nyata tanpa biaya lisensi per-user yang membengkak. NEXORANESIA Enterprise menangani arsitektur, integrasi IoT, hingga deployment on-premise/cloud.",
+  "updatedAt": "2026-12-15"
 }

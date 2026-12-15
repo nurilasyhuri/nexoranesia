@@ -2,7 +2,7 @@
   "slug": "panduan-membangun-lab-stem-robotika-modern-sekolah",
   "title": "Vendor Lab STEM Sekolah: Membangun Lab STEM & Robotika Modern di Sekolah: Anggaran, Kurikulum, & Standar Alat",
   "seoTitle": "Panduan Membangun Lab STEM & Robotika Sekolah Modern",
-  "description": "Panduan bagi yayasan dan kepala sekolah mendirikan Laboratorium STEM & Robotika berstandar industri. Analisis kebutuhan ruang, hardware, modul ajar, dan sertifikasi guru.",
+  "description": "Panduan bagi yayasan dan kepala sekolah mendirikan Laboratorium STEM & Robotika berstandar industri. Analisis kebutuhan ruang, hardware, modul ajar.",
   "category": "STEM & Lab Sekolah",
   "tags": [
     "lab stem sekolah",
@@ -106,5 +106,7 @@
   "ctaTitle": "Konsultasikan Pendirian Lab STEM di Sekolah Anda",
   "ctaText": "Hubungi tim NEXORANESIA Solutions untuk survey lokasi gratis, pembuatan proposal RAB resmi sekolah, dan katalog peralatan laboratorium.",
   "publishDate": "14 November 2026",
-  "publishedAt": "2026-11-14T07:20:55.640Z"
+  "publishedAt": "2026-11-14T07:20:55.640Z",
+  "quickAnswer": "Membangun Lab STEM & Robotika sekolah membutuhkan 4 pilar terpadu: paket perangkat keras (kit robotika, 3D printer, IoT trainer), kurikulum berjenjang selaras Merdeka Belajar, pelatihan guru (ToT), serta dukungan purna jual dan persiapan lomba.",
+  "updatedAt": "2026-12-15"
 }

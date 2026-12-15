@@ -2,7 +2,7 @@
   "slug": "perbandingan-mikrokontroler-robotika-arduino-esp32-raspberry-pi",
   "title": "Jual Kit Robotika & Elektronika: Mikrokontroler Robotika Edukasi: Arduino Uno vs ESP32 vs Raspberry Pi Pico",
   "seoTitle": "Arduino Uno vs ESP32 vs Raspberry Pi Pico untuk Robotika",
-  "description": "Analisis komparasi teknis Arduino Uno, ESP32, dan Raspberry Pi Pico untuk proyek robotika pelajar. Kecepatan clock, konektivitas WiFi/BLE, jumlah pin PWM, dan efisiensi daya.",
+  "description": "Analisis komparasi teknis Arduino Uno, ESP32, dan Raspberry Pi Pico untuk proyek robotika pelajar. Kecepatan clock, konektivitas WiFi/BLE, jumlah pin.",
   "category": "Robotika",
   "tags": [
     "arduino vs esp32",
@@ -120,5 +120,7 @@
   "ctaTitle": "Daftar Kursus Robotika, IoT & Pengadaan Lab STEM NEXORANESIA",
   "ctaText": "Kunjungi NEXORANESIA Store untuk pengadaan Arduino, ESP32, sensor modul, dan perlengkapan maker dengan garansi kualitas terpercaya.",
   "publishDate": "14 November 2026",
-  "publishedAt": "2026-11-14T07:20:55.640Z"
+  "publishedAt": "2026-11-14T07:20:55.640Z",
+  "quickAnswer": "Pilih Arduino Uno untuk pemula elektronika dan kontrol motor dasar, ESP32 untuk proyek IoT ber-WiFi/Bluetooth dengan harga ekonomis, dan Raspberry Pi / Pico untuk komputasi lebih berat seperti AI Computer Vision dan robot otonom.",
+  "updatedAt": "2026-12-15"
 }

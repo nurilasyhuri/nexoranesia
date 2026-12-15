@@ -2,7 +2,7 @@
   "slug": "pelatihan-coding-game-edukasi-anak-scratch-roblox-python",
   "title": "Bootcamp Coding Anak SD: Pembuatan Game Edukasi untuk Anak: Cara Mengubah Kebiasaan Main Game Menjadi Kreator Game Cerdas",
   "seoTitle": "Pelatihan Coding Game Edukasi Anak: Scratch, Roblox & Python",
-  "description": "Panduan kursus dan pelatihan membuat game edukatif untuk anak SD hingga SMA. Belajar logika computational thinking melalui Scratch 3.0, Roblox Lua 3D, hingga Python Pygame.",
+  "description": "Panduan kursus dan pelatihan membuat game edukatif untuk anak SD hingga SMA. Belajar logika computational thinking melalui Scratch 3.0, Roblox Lua 3D.",
   "publishDate": "25 November 2026",
   "publishedAt": "2026-11-25T21:35:10.000Z",
   "author": "Tim Game Development & Creative Tech NEXORANESIA",
@@ -118,5 +118,7 @@
     }
   ],
   "ctaTitle": "Daftar Kursus Coding, AI & GameDev Pelajar di NEXORANESIA",
-  "ctaText": "Daftarkan putra-putri Anda pada kelas Pelatihan Coding & Game Edukasi NEXORANESIA Academy. Tersedia opsi kelas privat tatap muka dan kelas online interaktif seluruh Indonesia."
+  "ctaText": "Daftarkan putra-putri Anda pada kelas Pelatihan Coding & Game Edukasi NEXORANESIA Academy. Tersedia opsi kelas privat tatap muka dan kelas online interaktif seluruh Indonesia.",
+  "quickAnswer": "Pelatihan coding game edukasi mengalihkan waktu layar pasif anak menjadi aktivitas produktif merancang karakter, alur cerita, dan logika mekanik game sendiri menggunakan Scratch, Roblox Studio, dan Python dengan bimbingan mentor praktisi.",
+  "updatedAt": "2026-12-15"
 }

@@ -2,7 +2,7 @@
   "slug": "cara-merakit-robot-line-follower-cepat-lomba-pid",
   "title": "Les Privat AI & Pemrograman: Robot Line Follower Cepat untuk Lomba: Rumus Sensor PID, Motor DC, & Kalibrasi Track",
   "seoTitle": "Merakit Robot Line Follower Lomba Cepat dengan Tuning PID",
-  "description": "Panduan teknis merakit robot line follower analog & mikro untuk kompetisi. Rumus algoritma PID, kalibrasi photodioda sensor bar, pemilihan gear ratio motor, dan baterai LiPo.",
+  "description": "Panduan teknis merakit robot line follower analog & mikro untuk kompetisi. Rumus algoritma PID, kalibrasi photodioda sensor bar, pemilihan gear ratio.",
   "category": "Robotika",
   "tags": [
     "robot line follower",
@@ -106,5 +106,7 @@
   "ctaTitle": "Daftar Kursus Robotika, IoT & Pengadaan Lab STEM NEXORANESIA",
   "ctaText": "Dapatkan Nexoranesia Apex Line Follower Kit di NEXORANESIA Store lengkap dengan skematik PCB presisi dan source code tuning PID teruji.",
   "publishDate": "14 November 2026",
-  "publishedAt": "2026-11-14T07:20:55.640Z"
+  "publishedAt": "2026-11-14T07:20:55.640Z",
+  "quickAnswer": "Robot Line Follower juara lomba mengombinasikan array sensor photodiode/IR 8–16 channel, motor DC high-RPM dengan driver MOSFET, serta algoritma kendali PID (Proportional–Integral–Derivative) yang dikalibrasi terhadap pencahayaan dan radius tikungan track.",
+  "updatedAt": "2026-12-15"
 }

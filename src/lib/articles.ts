@@ -18,12 +18,14 @@ export interface Article {
   description: string;
   publishDate: string;
   publishedAt: string;
+  updatedAt?: string;
   author: string;
   authorRole: string;
   category: string;
   tags: string[];
   heroImage: string;
   readTime: string;
+  quickAnswer?: string;
   intro: string;
   section1Title: string;
   section1Content: string;

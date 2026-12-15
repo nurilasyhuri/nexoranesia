@@ -2,7 +2,7 @@
   "slug": "belajar-ai-computer-vision-python-pelajar-mediapipe",
   "title": "Kursus Robotika & Coding: Artificial Intelligence (AI) & Computer Vision untuk Pelajar: Deteksi Tangan dengan Python & MediaPipe",
   "seoTitle": "Belajar AI & Computer Vision untuk Pelajar dengan Python",
-  "description": "Panduan praktis siswa SMP-SMA belajar Artificial Intelligence. Tutorial deteksi 21 titik tangan webcam real-time menggunakan Python, OpenCV, dan Google MediaPipe.",
+  "description": "Panduan praktis siswa SMP-SMA belajar Artificial Intelligence. Tutorial deteksi 21 titik tangan webcam real-time menggunakan Python, OpenCV, dan Google.",
   "category": "Artificial Intelligence",
   "tags": [
     "belajar ai pelajar",
@@ -106,5 +106,7 @@
   "ctaTitle": "Daftar Kursus Coding, AI & GameDev Pelajar di NEXORANESIA",
   "ctaText": "Ikuti kursus Python & AI Junior di NEXORANESIA Academy. Siswa diajak praktik membangun proyek computer vision, deteksi wajah, dan integrasi robot nyata.",
   "publishDate": "14 November 2026",
-  "publishedAt": "2026-11-14T07:20:55.640Z"
+  "publishedAt": "2026-11-14T07:20:55.640Z",
+  "quickAnswer": "Pelajar SMP/SMA dapat membangun proyek AI Computer Vision deteksi tangan real-time cukup menggunakan Python, OpenCV, dan Google MediaPipe di laptop standar tanpa GPU mahal. Di NEXORANESIA Academy, materi ini diajarkan bertahap dari dasar Python hingga integrasi kendali robot/IoT.",
+  "updatedAt": "2026-12-15"
 }

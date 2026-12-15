@@ -3,6 +3,7 @@ import './globals.css';
 import { CartProvider } from '@/context/CartContext';
 import { CartDrawer } from '@/components/CartDrawer';
 import { WhatsAppWidget } from '@/components/WhatsAppWidget';
+import { AnalyticsTracker } from '@/components/AnalyticsTracker';
 import { COMPANY_INFO } from '@/data/ecosystem';
 
 export const metadata: Metadata = {
@@ -55,6 +56,7 @@ export default function RootLayout({
           {children}
           <CartDrawer />
           <WhatsAppWidget />
+          <AnalyticsTracker />
         </CartProvider>
       </body>
     </html>

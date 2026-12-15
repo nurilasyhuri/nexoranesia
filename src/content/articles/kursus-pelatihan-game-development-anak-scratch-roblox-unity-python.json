@@ -2,7 +2,7 @@
   "slug": "kursus-pelatihan-game-development-anak-scratch-roblox-unity-python",
   "title": "Bootcamp Robotika & IoT SMP: Game Development Anak & Remaja: Belajar Bikin Game 2D & 3D dari Nol Sampai Rilis",
   "seoTitle": "Kursus & Pelatihan Game Development Anak & Remaja Terbaik",
-  "description": "Program kursus dan pelatihan game development untuk anak dan remaja. Belajar coding membuat game 2D & 3D di Scratch, Roblox Studio Lua, Pygame, hingga Unity C# dengan bimbingan mentor private.",
+  "description": "Program kursus dan pelatihan game development untuk anak dan remaja. Belajar coding membuat game 2D & 3D di Scratch, Roblox Studio Lua, Pygame, hingga.",
   "publishDate": "27 November 2026",
   "publishedAt": "2026-11-27T14:12:00.000Z",
   "author": "Tim Akademik & Pelatihan NEXORANESIA Academy",
@@ -113,5 +113,7 @@
     }
   ],
   "ctaTitle": "Daftarkan Anak Anda di Kursus Game Development NEXORANESIA Sekarang",
-  "ctaText": "Ubah kegemaran main game putra-putri Anda menjadi keahlian masa depan. Hubungi konsultan NEXORANESIA via WhatsApp untuk konsultasi kurikulum dan jadwal les privat hari ini."
+  "ctaText": "Ubah kegemaran main game putra-putri Anda menjadi keahlian masa depan. Hubungi konsultan NEXORANESIA via WhatsApp untuk konsultasi kurikulum dan jadwal les privat hari ini.",
+  "quickAnswer": "Kursus game development anak & remaja memetakan jalur belajar sesuai usia: Scratch untuk logika game 2D (SD), Roblox Studio/Lua untuk dunia 3D interaktif (SMP), hingga Python/Unity C# untuk portofolio game siap rilis (SMA).",
+  "updatedAt": "2026-12-15"
 }
